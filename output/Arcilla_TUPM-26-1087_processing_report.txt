@@ -1,0 +1,12 @@
+PYTHON FILE-HANDLING PROCESSING REPORT
+--------------------------------------
+Last Name: Arcilla
+Student ID: TUPM-26-1087
+Seed Digit: 7
+ID Sum: 24
+Verification Value: 175
+Dataset Sample Size: 74
+Valid Records: 74
+Average Global Active Power: 4.055
+JSON File: Arcilla_TUPM-26-1087_record.json
+Backup File: Arcilla_TUPM-26-1087_record.csv

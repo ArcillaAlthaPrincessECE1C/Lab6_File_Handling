@@ -1,0 +1,5 @@
+Student: Arcilla
+Student ID: TUPM-26-1087
+Seed digit: 7
+ID sum: 24
+Verification value: 175
